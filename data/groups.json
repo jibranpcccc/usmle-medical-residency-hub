@@ -1,5 +1,24 @@
 [
   {
+    "id": "usmle-international-medical-grads-hub-reddit-11",
+    "title": "r/investing Portfolio Allocation",
+    "platform": "Reddit",
+    "category": "Asset Management",
+    "memberCount": "2,600,000+ members",
+    "description": "Global investing discussions, international asset allocation, risk mitigation, and institutional macroeconomic trends.",
+    "joinUrl": "https://www.reddit.com/r/investing/",
+    "tags": [
+      "investing",
+      "assets",
+      "stocks",
+      "global"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-11-30"
+  },
+  {
     "id": "usmle-international-medical-grads-hub-reddit-10",
     "title": "r/Entrepreneur Global Founders",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-11-29"
   },
   {
@@ -1024,24 +1043,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "usmle-international-medical-grads-hub-reddit-11",
-    "title": "r/investing Portfolio Allocation",
-    "platform": "Reddit",
-    "category": "Asset Management",
-    "memberCount": "2,600,000+ members",
-    "description": "Global investing discussions, international asset allocation, risk mitigation, and institutional macroeconomic trends.",
-    "joinUrl": "https://www.reddit.com/r/investing/",
-    "tags": [
-      "investing",
-      "assets",
-      "stocks",
-      "global"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "usmle-international-medical-grads-hub-reddit-12",
