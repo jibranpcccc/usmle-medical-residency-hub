@@ -1,5 +1,24 @@
 [
   {
+    "id": "usmle-international-medical-grads-hub-discord-17",
+    "title": "Personal Finance Community Discord",
+    "platform": "Discord",
+    "category": "Personal Finance",
+    "memberCount": "95,000+ members",
+    "description": "Real-time Discord community providing guidance on budgeting, cross-border accounts, tax planning, and investment allocation.",
+    "joinUrl": "https://discord.gg/personalfinance",
+    "tags": [
+      "finance",
+      "discord",
+      "budgeting",
+      "wealth"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-10"
+  },
+  {
     "id": "usmle-international-medical-grads-hub-discord-16",
     "title": "Nomads Official Discord Community",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-09"
   },
   {
@@ -1138,24 +1157,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "usmle-international-medical-grads-hub-discord-17",
-    "title": "Personal Finance Community Discord",
-    "platform": "Discord",
-    "category": "Personal Finance",
-    "memberCount": "95,000+ members",
-    "description": "Real-time Discord community providing guidance on budgeting, cross-border accounts, tax planning, and investment allocation.",
-    "joinUrl": "https://discord.gg/personalfinance",
-    "tags": [
-      "finance",
-      "discord",
-      "budgeting",
-      "wealth"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "usmle-international-medical-grads-hub-discord-18",
