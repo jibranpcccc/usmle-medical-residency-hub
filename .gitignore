@@ -1,2 +1,4 @@
 .netlify/
 .vercel/
+.vercel
+.env*
