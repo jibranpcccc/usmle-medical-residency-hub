@@ -1,5 +1,24 @@
 [
   {
+    "id": "usmle-international-medical-grads-hub-telegram-20",
+    "title": "Nomad Capitalist Updates Telegram",
+    "platform": "Telegram",
+    "category": "Offshore Strategy",
+    "memberCount": "72,000+ members",
+    "description": "Curated analysis on global citizenship, offshore banking jurisdictions, legal tax strategies, and passport diversification.",
+    "joinUrl": "https://t.me/nomadcapitalist",
+    "tags": [
+      "nomad",
+      "telegram",
+      "offshore",
+      "passports"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-21"
+  },
+  {
     "id": "usmle-international-medical-grads-hub-discord-19",
     "title": "Expat Entrepreneurs Discord Lounge",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-18"
   },
   {
@@ -1195,24 +1214,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "usmle-international-medical-grads-hub-telegram-20",
-    "title": "Nomad Capitalist Updates Telegram",
-    "platform": "Telegram",
-    "category": "Offshore Strategy",
-    "memberCount": "72,000+ members",
-    "description": "Curated analysis on global citizenship, offshore banking jurisdictions, legal tax strategies, and passport diversification.",
-    "joinUrl": "https://t.me/nomadcapitalist",
-    "tags": [
-      "nomad",
-      "telegram",
-      "offshore",
-      "passports"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "usmle-international-medical-grads-hub-telegram-21",
