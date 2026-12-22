@@ -1,5 +1,24 @@
 [
   {
+    "id": "usmle-international-medical-grads-hub-telegram-21",
+    "title": "Offshore Banking & Tax Network Telegram",
+    "platform": "Telegram",
+    "category": "Offshore Banking",
+    "memberCount": "45,000+ members",
+    "description": "Updates on international banking regulations, multi-currency accounts, international wire routing, and compliance standards.",
+    "joinUrl": "https://t.me/offshorebanking",
+    "tags": [
+      "offshore",
+      "telegram",
+      "banking",
+      "compliance"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-22"
+  },
+  {
     "id": "usmle-international-medical-grads-hub-telegram-20",
     "title": "Nomad Capitalist Updates Telegram",
     "platform": "Telegram",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-21"
   },
   {
@@ -1214,24 +1233,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "usmle-international-medical-grads-hub-telegram-21",
-    "title": "Offshore Banking & Tax Network Telegram",
-    "platform": "Telegram",
-    "category": "Offshore Banking",
-    "memberCount": "45,000+ members",
-    "description": "Updates on international banking regulations, multi-currency accounts, international wire routing, and compliance standards.",
-    "joinUrl": "https://t.me/offshorebanking",
-    "tags": [
-      "offshore",
-      "telegram",
-      "banking",
-      "compliance"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "usmle-international-medical-grads-hub-telegram-22",
