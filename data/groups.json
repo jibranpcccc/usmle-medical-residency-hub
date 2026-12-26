@@ -1,5 +1,24 @@
 [
   {
+    "id": "usmle-international-medical-grads-hub-telegram-22",
+    "title": "Dubai Business & LLC Setup Telegram",
+    "platform": "Telegram",
+    "category": "UAE Business",
+    "memberCount": "58,000+ members",
+    "description": "Guidance and networking for UAE freezone setups, corporate bank account approvals, Emirates IDs, and tax residency certificates.",
+    "joinUrl": "https://t.me/dubaibusiness",
+    "tags": [
+      "dubai",
+      "telegram",
+      "business",
+      "tax-free"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-26"
+  },
+  {
     "id": "usmle-international-medical-grads-hub-telegram-21",
     "title": "Offshore Banking & Tax Network Telegram",
     "platform": "Telegram",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-22"
   },
   {
@@ -1233,24 +1252,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "usmle-international-medical-grads-hub-telegram-22",
-    "title": "Dubai Business & LLC Setup Telegram",
-    "platform": "Telegram",
-    "category": "UAE Business",
-    "memberCount": "58,000+ members",
-    "description": "Guidance and networking for UAE freezone setups, corporate bank account approvals, Emirates IDs, and tax residency certificates.",
-    "joinUrl": "https://t.me/dubaibusiness",
-    "tags": [
-      "dubai",
-      "telegram",
-      "business",
-      "tax-free"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "usmle-international-medical-grads-hub-telegram-23",
