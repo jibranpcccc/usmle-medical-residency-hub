@@ -1,5 +1,24 @@
 [
   {
+    "id": "usmle-international-medical-grads-hub-telegram-24",
+    "title": "Expat Tax & Relocation Alerts Telegram",
+    "platform": "Telegram",
+    "category": "Relocation News",
+    "memberCount": "34,000+ members",
+    "description": "Timely alerts on global immigration policies, golden visa price changes, bilateral tax treaties, and exit taxes.",
+    "joinUrl": "https://t.me/expattax",
+    "tags": [
+      "tax",
+      "telegram",
+      "immigration",
+      "treaties"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-29"
+  },
+  {
     "id": "usmle-international-medical-grads-hub-telegram-23",
     "title": "Digital Nomad Wealth Telegram",
     "platform": "Telegram",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-28"
   },
   {
@@ -1271,24 +1290,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "usmle-international-medical-grads-hub-telegram-24",
-    "title": "Expat Tax & Relocation Alerts Telegram",
-    "platform": "Telegram",
-    "category": "Relocation News",
-    "memberCount": "34,000+ members",
-    "description": "Timely alerts on global immigration policies, golden visa price changes, bilateral tax treaties, and exit taxes.",
-    "joinUrl": "https://t.me/expattax",
-    "tags": [
-      "tax",
-      "telegram",
-      "immigration",
-      "treaties"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "usmle-international-medical-grads-hub-telegram-25",
