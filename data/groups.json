@@ -1,5 +1,24 @@
 [
   {
+    "id": "usmle-international-medical-grads-hub-reddit-26",
+    "title": "r/legaladvice Legal Fundamentals",
+    "platform": "Reddit",
+    "category": "Legal Principles",
+    "memberCount": "2,800,000+ members",
+    "description": "Discussions on contractual law, business formation, liability protections, intellectual property, and jurisdictional principles.",
+    "joinUrl": "https://www.reddit.com/r/legaladvice/",
+    "tags": [
+      "legal",
+      "contracts",
+      "law",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "id": "usmle-international-medical-grads-hub-telegram-25",
     "title": "Bloomberg Wealth & Macro Broadcast",
     "platform": "Telegram",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -1309,24 +1328,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "usmle-international-medical-grads-hub-reddit-26",
-    "title": "r/legaladvice Legal Fundamentals",
-    "platform": "Reddit",
-    "category": "Legal Principles",
-    "memberCount": "2,800,000+ members",
-    "description": "Discussions on contractual law, business formation, liability protections, intellectual property, and jurisdictional principles.",
-    "joinUrl": "https://www.reddit.com/r/legaladvice/",
-    "tags": [
-      "legal",
-      "contracts",
-      "law",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "usmle-international-medical-grads-hub-reddit-27",
